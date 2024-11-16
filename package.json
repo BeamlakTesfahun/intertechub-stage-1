@@ -5,8 +5,8 @@
   "description": "Setting up a basic web server using Node.js and Express.js",
   "main": "server.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "author": "Beamlak",
   "license": "ISC",
